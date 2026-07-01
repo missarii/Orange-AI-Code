@@ -1,0 +1,10 @@
+# Option 1 — one-command (venv already set up, so instant):
+./run.sh
+
+# Option 2 — activate venv manually:
+source .venv/bin/activate
+python main.py
+
+# Option 3 — one-shot task:
+./run.sh "Build a Flask app and run it on port 5000"
+
